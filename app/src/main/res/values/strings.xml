@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MatKey</string>
+    <string name="persian">فارسی</string>
+    <string name="english">English</string>
+    <string name="arabic">العربية</string>
+    <string name="turkish">Türkçe</string>
+    <string name="german">Deutsch</string>
+    <string name="french">Français</string>
+</resources>
