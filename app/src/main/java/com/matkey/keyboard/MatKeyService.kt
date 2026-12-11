@@ -19,6 +19,7 @@ import android.view.inputmethod.InputContentInfo
 import android.content.ClipDescription
 import android.widget.EditText
 import android.widget.HorizontalScrollView
+import android.widget.ScrollView
 import android.text.TextWatcher
 import android.text.Editable
 import android.widget.Button
